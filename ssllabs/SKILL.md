@@ -26,7 +26,7 @@ Wrapper: `scripts/ssllabs_check.py` (incluido en esta skill). Documentación ofi
 
 ## Alcance y restricciones (leer antes de ejecutar)
 
-- Solo aplica a **hosts con exposición pública a internet** resolubles por SSL Labs (servidores web, balanceadores, CDN). No sirve para servidores internos/on-prem sin publicación externa - para esos casos usar `openssl s_client` local o la skill `auditar` de esta colección.
+- Solo aplica a **hosts con exposición pública a internet** resolubles por SSL Labs (servidores web, balanceadores, CDN). No sirve para servidores internos/on-prem sin publicación externa - para esos casos usar `openssl s_client` local o la skill `auditar` del repo `claude-code-skills-toolkit`.
 - Si configuras `--restrict-to` (ver Paso 0), el script solo evalúa los dominios que declaraste como propios. Para evaluar un dominio de terceros (ej. un proveedor contratado) se requiere levantar esa restricción explícitamente y tener **confirmación de que existe autorización para evaluar ese dominio** (ej. un proveedor contratado que la otorgó).
 - **Nunca usar `--publish`** salvo que se pida explícitamente: expone el resultado (incluyendo IP, grado y detalle de vulnerabilidades) en los boards públicos de SSL Labs, visibles por cualquiera.
 - Cada evaluación nueva (`startNew=on`) tarda un mínimo de ~60 segundos; el script hace polling automático. No lanzar evaluaciones repetidas del mismo host en paralelo - la API limita evaluaciones concurrentes por cliente (headers `X-Max-Assessments` / `X-Current-Assessments`).
