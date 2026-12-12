@@ -40,7 +40,16 @@ señal de la API a severidad de hallazgo.
 
 ## Instalación
 
-Cada skill es independiente. Copia la carpeta completa a tu directorio de
+Como plugin de Claude Code, desde una sesión:
+
+```
+/plugin marketplace add matias00allende/claude-code-skills-toolkit
+/plugin install security-skills@matias-allende
+```
+
+Instaladas así, las skills llevan el prefijo del plugin: `/security-skills:ssllabs`.
+
+Por copia: cada skill es independiente. Copia la carpeta completa a tu directorio de
 skills de Claude Code:
 
 ```bash

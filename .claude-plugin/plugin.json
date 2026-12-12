@@ -1,0 +1,20 @@
+{
+  "name": "security-skills",
+  "description": "Cuatro skills de seguridad en español: escáneres con triage, TLS/SSL con SSL Labs, seguridad de aplicaciones con IA y agentes, e ingeniería reversa de sistemas heredados.",
+  "author": {
+    "name": "Matías Allende",
+    "url": "https://github.com/matias00allende"
+  },
+  "homepage": "https://github.com/matias00allende/claude-code-security-skills",
+  "repository": "https://github.com/matias00allende/claude-code-security-skills",
+  "license": "MIT",
+  "keywords": [
+    "skills",
+    "seguridad",
+    "sast",
+    "tls",
+    "owasp",
+    "español"
+  ],
+  "skills": "."
+}
